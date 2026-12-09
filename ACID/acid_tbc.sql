@@ -524,6 +524,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('273301','2733','4','0','100','0','0','0','0','0','0','0','1','895','896','0','0','0','0','0','0','0','0','0','Apothecary Jorell - Random Say on Aggro'),
 -- Stromgarde Cavalryman 2738
 ('273801','2738','9','0','100','1025','10','60','7000','9000','0','0','11','6268','0','0','0','0','0','0','0','0','0','0','Stromgarde Cavalryman - Cast Rushing Charge'),
+('273802','2738','6','0','100','0','0','0','0','0','0','0','11','8894','15','0','0','0','0','0','0','0','0','0','Stromgarde Cavalryman - Cast Stromgarde Death on Death'),
 -- Myzrael 2755
 ('275501','2755','0','0','100','1025','5000','15000','20000','20000','0','0','11','4938','17','0','0','0','0','0','0','0','0','0','Myzrael - Cast Myzrael Earthquake'),
 ('275502','2755','0','0','100','1024','300000','360000','0','0','0','0','11','4937','15','0','0','0','0','0','0','0','0','0','Myzrael - Cast Summon Prismatic Exiles'),
@@ -1397,10 +1398,9 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1439001','14390','11','0','100','0','0','0','0','0','0','0','57','2','25','0','0','0','0','0','0','0','0','0','Expeditionary Mountaineer - Enable Range Mode on Spawn'),
 ('1439002','14390','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Expeditionary Mountaineer - Flee at 15% HP'),
 ('1439003','14390','9','0','100','1025','5','30','2300','3900','0','0','11','6660','1','256','0','0','0','0','0','0','0','0','Expeditionary Mountaineer - Cast Shoot'),
--- Expeditionary Priest 14393
+-- Expeditionary Priest 14393 - creature_spell_list, Heal timers guessed
 ('1439301','14393','11','0','100','0','0','0','0','0','0','0','57','2','35','0','0','0','0','0','0','0','0','0','Expeditionary Priest - Enable Range Mode on Spawn'),
 ('1439302','14393','2','0','100','0','15','0','0','0','0','0','25','0','0','0','1','1150','0','0','0','0','0','0','Expeditionary Priest - Flee at 15% HP'),
-('1439303','14393','9','0','100','1025','0','30','3100','4800','0','0','11','9734','1','256','0','0','0','0','0','0','0','0','Expeditionary Priest - Cast Holy Smite'),
 -- Mor'zul Bloodbringer (14436) - NSR
 -- Gorzeeki Wildeyes (14437) - NSR
 -- Franklin the Friendly (14529) - npc_klinfran
@@ -1453,7 +1453,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1237802','12378','0','0','100','1025','4000','12000','10000','20000','0','0','11','13748','1','0','0','0','0','0','0','0','0','0','Damned Soul - Cast Arcane Bolt'),
 ('1237803','12378','0','0','100','1281','0','0','3000','4000','0','0','11','20825','1','256','0','0','0','0','0','0','0','0','Damned Soul - Cast Shadow Bolt (Range Mode)'),
 ('1237804','12378','0','0','100','1537','0','0','5000','10000','0','0','11','20825','1','256','0','0','0','0','0','0','0','0','Damned Soul - Cast Shadow Bolt (Melee Mode)'),
--- Unliving Caretaker 12379
+-- Unliving Caretaker 12379 - Enrage on friend death only in combat guessed
 ('1237901','12379','0','0','100','1025','3000','5000','8000','10000','0','0','11','38621','1','0','0','0','0','0','0','0','0','0','Unliving Caretaker - Cast Debilitating Strike'),
 ('1237902','12379','30','1','100','0','5','12380','0','0','0','0','11','8599','0','0','1','1151','0','0','0','0','0','0','Unliving Caretaker - Cast Enrage on Receiving Unliving Resident AI_EVENT_CUSTOM_EVENTAI_A (Phase 1)'),
 ('1237903','12379','4','0','100','0','0','0','0','0','0','0','22','1','0','0','0','0','0','0','0','0','0','0','Unliving Caretaker - Set Phase 1 on Aggro'),
@@ -11884,7 +11884,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('715602','7156','2','0','100','1024','50','0','0','0','0','0','39','25','0','0','1','1064','0','0','0','0','0','0','Deadwood Den Watcher - Call For Help, Emote at 50% HP'),
 ('715603','7156','0','0','100','1025','4000','11000','12000','15000','0','0','11','13583','4','32','0','0','0','0','0','0','0','0','Deadwood Den Watcher - Cast Curse of Deadwood'),
 ('715604','7156','6','0','100','0','0','0','0','0','0','0','45','5','25','0','0','0','0','0','0','0','0','0','Deadwood Den Watcher - Send AI_EVENT_CUSTOM_EVENTAI_A on Death'),
--- Deadwood Avenger 7157
+-- Deadwood Avenger 7157 - Enrage on friend death only in combat guessed
 ('715701','7157','0','0','100','1025','4000','11000','12000','15000','0','0','11','13583','4','32','0','0','0','0','0','0','0','0','Deadwood Avenger - Cast Curse of Deadwood'),
 ('715702','7157','30','1','100','0','5','7155','0','0','0','0','11','8599','0','0','1','1151','0','0','0','0','0','0','Deadwood Avenger - Cast Enrage on Receiving Deadwood Pathfinder AI_EVENT_CUSTOM_EVENTAI_A (Phase 1)'),
 ('715703','7157','30','1','100','0','5','7156','0','0','0','0','11','8599','0','0','1','1151','0','0','0','0','0','0','Deadwood Avenger - Cast Enrage on Receiving Deadwood Den Watcher AI_EVENT_CUSTOM_EVENTAI_A (Phase 1)'),
@@ -18671,7 +18671,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('2234204','22342','0','0','100','1025','9000','14000','14000','20000','0','0','11','22744','4','1024','0','0','0','0','0','0','0','0','Deathshadow Spellbinder - Cast Chains of Ice'),
 ('2234205','22342','9','0','100','1025','0','40','5800','6600','0','0','11','34446','1','256','0','0','0','0','0','0','0','0','Deathshadow Spellbinder - Cast Arcane Missiles'),
 ('2234206','22342','30','2','100','1','5','22400','0','0','0','0','11','39123','10','0','22','1','0','0','50','1','0','0','Deathshadow Spellbinder - Cast Purple Beam and Set Phase 1 and Set React State on Receive AI Event A (Phase 0)'),
-('2234207','22342','1','1','100','1','7000','9000','0','0','0','0','52','3','0','0','22','0','0','0','50','2','0','0','Deathshadow Spellbinder - Interrupt Channeling and Set Phase 0 and Set React State on Timer OOC (Phase 1)'),
+('2234207','22342','1','1','100','1','10000','16000','10000','16000','0','0','52','3','0','0','22','0','0','0','50','2','0','0','Deathshadow Spellbinder - Interrupt Channeling and Set Phase 0 and Set React State on Timer OOC (Phase 1)'),
 ('2234208','22342','4','0','100','0','0','0','0','0','0','0','50','2','0','0','0','0','0','0','0','0','0','0','Deathshadow Spellbinder - Set React State on Aggro'),
 -- Deathshadow Archon 22343
 ('2234301','22343','0','0','100','1025','6000','12000','20000','26000','0','0','11','31996','1','0','0','0','0','0','0','0','0','0','Deathshadow Archon - Cast Bloodthirst'),
