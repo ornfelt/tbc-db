@@ -38,7 +38,7 @@ INSERT INTO `creature_movement` (`id`, `point`, `PositionX`, `PositionY`, `Posit
 (@CGUID+27, 6, 212.08867, 95.137436, 130.44542, 100, 0, 0), -- Waypoint Spline
 (@CGUID+27, 7, 212.22739, 100.98151, 129.93704, 100, 0, 0), -- Waypoint
 (@CGUID+27, 8, 211.82407, 94.00393, 128.4346, 100, 0, 0), -- Spline Type: 1 (Stop)
-(@CGUID+27, 9, 208.23633, 77.914444, 128.4347, 100, 1, 407501), -- Spline Endpoint, Starts Random Movement
+(@CGUID+27, 9, 208.23633, 77.914444, 128.4347, 100, 1, 407503), -- Spline Endpoint, Starts Random Movement
 (@CGUID+34, 1, 202.90, 22.91, 89.01, 100, 0, 0),
 (@CGUID+34, 2, 187.73, 24.21, 89.00, 100, 0, 0),
 (@CGUID+34, 3, 184.40, 24.02, 88.91, 100, 0, 0),
@@ -818,9 +818,9 @@ INSERT INTO `game_event_gameobject` (`guid`, `event`) VALUES
 -- DBSCRIPTS
 -- =========
 
-DELETE FROM `dbscripts_on_creature_movement` WHERE `id` IN (407501,1043201);
+DELETE FROM `dbscripts_on_creature_movement` WHERE `id` IN (407503,1043201);
 INSERT INTO `dbscripts_on_creature_movement` (`id`, `delay`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
-(407501, 0, 20, 1, 1, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 'Rat (4075) - MovementType 1 and Spawndist 1'),
+(407503, 0, 20, 1, 1, 0, 0, 0, 12, 0, 0, 0, 0, 0, 0, 0, 0, 'Rat (4075) - MovementType 1 and Spawndist 1'),
 (1043201, 1000, 0, 0, 0, 0, 0, 0, 0, 7194, 0, 0, 0, 0, 0, 0, 0, ''),
 (1043201, 10000, 0, 0, 0, 0, 0, 0, 0, 7193, 0, 0, 0, 0, 0, 0, 0, ''),
 (1043201, 20000, 0, 0, 0, 0, 0, 0, 0, 7191, 0, 0, 0, 0, 0, 0, 0, '');
