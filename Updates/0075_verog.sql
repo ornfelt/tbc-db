@@ -25,5 +25,4 @@ UPDATE creature_template SET ExtraFlags = 64 WHERE entry IN (3395);
 DELETE FROM `dbscripts_on_relay` WHERE `id` = 9005;
 INSERT INTO `dbscripts_on_relay` (`id`, `delay`, `priority`, `command`, `datalong`, `datalong2`, `datalong3`, `buddy_entry`, `search_radius`, `data_flags`, `dataint`, `dataint2`, `dataint3`, `dataint4`, `x`, `y`, `z`, `o`, `comments`) VALUES
 (9005, 0, 0, 31, 3395, 100000, 0, 0, 0, 8, 0, 0, 0, 0, 0, 0, 0, 0, 'Terminate Script if Verog the Dervish 3395 IS found alife in range'),
-(9005, 1, 1, 58, 18014, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Summon Verog the Dervish 3395'),
-(9005, 1, 2, 0, 0, 0, 0, 0, 0, 0, 1191, 0, 0, 0, 0, 0, 0, 0, 'Say Text');
+(9005, 1, 1, 58, 18014, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 'Summon Verog the Dervish 3395');
