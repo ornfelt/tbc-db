@@ -29305,9 +29305,7 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 ('1601801','16018','11','0','100','0','0','0','0','0','0','0','11','30079','0','34','0','0','0','0','0','0','0','0','Bile Retcher - Cast Retching Plague on Spawn'),
 ('1601802','16018','0','0','75','1025','15000','15000','10000','10000','0','0','11','27862','1','0','0','0','0','0','0','0','0','0','Bile Retcher - Cast Bile Retcher Slam'),
 ('1601803','16018','0','0','100','1025','10000','10000','15000','15000','0','0','11','27807','1','0','0','0','0','0','0','0','0','0','Bile Retcher - Cast Bile Vomit'),
--- Mad Scientist 16020
-('1602001','16020','2','0','80','1025','30','0','10000','10000','0','0','11','28306','0','0','0','0','0','0','0','0','0','0','Mad Scientist - Cast Greater Heal'),
-('1602002','16020','0','0','100','1025','7600','17300','6000','13300','0','0','11','28301','16','512','0','0','0','0','0','0','0','0','Mad Scientist - Cast Mana Burn on Random Player Mana User'),
+-- Mad Scientist 16020 - creature_spell_list
 -- Living Monstrosity 16021
 ('1602101','16021','0','0','100','1025','6000','12000','8000','12000','0','0','11','27990','5','0','0','0','0','0','0','0','0','0','Living Monstrosity - Cast Fear'),
 ('1602102','16021','0','0','100','1025','5000','5000','10000','10000','0','0','11','28293','4','0','0','0','0','0','0','0','0','0','Living Monstrosity - Cast Chain Lighting'),
@@ -32772,17 +32770,17 @@ INSERT INTO `creature_ai_scripts` (`id`,`creature_id`,`event_type`,`event_invers
 -- Festival Loremaster 16817
 -- Festival Talespinner 16818
 -- Stormwind Firebreather 17038
-('1703801','17038','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Stormwind Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1703801','17038','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Stormwind Firebreather - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Orgrimmar Fireeater 17041
-('1704101','17041','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Orgrimmar Fireeater - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1704101','17041','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Orgrimmar Fireeater - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Ironforge Firebreather 17048
-('1704801','17048','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Ironforge Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1704801','17048','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Ironforge Firebreather - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Darnassus Firebreather 17049
-('1704901','17049','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Darnassus Firebreather - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1704901','17049','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Darnassus Firebreather - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Thunder Bluff Fireeater 17050
-('1705001','17050','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Thunder Bluff Fireeater - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1705001','17050','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Thunder Bluff Fireeater - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Undercity Fireeater 17051
-('1705101','17051','1','0','100','1','15000','30000','15000','30000','0','0','11','29403','0','1','0','0','0','0','0','0','0','0','Undercity Fireeater - Cast Holiday Breath of Fire, Effect (NPC)'),
+('1705101','17051','11','0','100','0','0','0','0','0','0','0','11','29402','0','34','0','0','0','0','0','0','0','0','Undercity Fireeater - Cast Holiday - Breath of Fire Aura (NPC) on Spawn'),
 -- Dancing Flames 25305
 ('2530501','25305','11','0','100','0','0','0','0','0','0','0','11','45427','0','0','5','10','0','0','0','0','0','0','Dancing Flames - Cast Brazier Dance and Emote Dance on Spawn'),
 ('2530502','25305','22','0','100','1','34','0','0','0','0','0','11','47057','6','0','0','0','0','0','0','0','0','0','Dancing Flames - Cast Fiery Seduction on Player on Receive Emote Dance'),
