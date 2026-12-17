@@ -3024,19 +3024,21 @@ function show_help
   echo "   -NoWait"
   echo "    With any option: no countdown before a step that discards data (FORCE_WAIT=NO)"
   echo
-  echo "   -InstallAll rootuser rootpass"
+  echo "   -InstallAll rootuser rootpass [DeleteAll]"
   echo "    Install all db by droping previous ones and recreate them from scratch"
   echo "    Require root access with arg1 as root username and arg2 as root password"
+  echo "    DeleteAll as arg3 skips the confirmation"
   echo
-  echo "   -CreateAllDBandUser rootuser rootpass"
+  echo "   -CreateAllDBandUser rootuser rootpass [DeleteAll]"
   echo "    Create only databases and set user right to them (no table or data will be created)"
+  echo "    DeleteAll as arg3 skips the confirmation"
   echo
   echo "   -Backup [full]"
   echo "    Create a world database backup or a full backup if arg1 is set to full"
   echo
   echo "   -Restore filename"
   echo "    Restore the file data to its specific database, only backup done by this tools are supported."
-  echo "    You can use 'all-database' as filename to try to restore all database using latest backup"
+  echo "    You can use 'all-databases' as filename to try to restore all database using latest backup"
 }
 
 ###############################################
